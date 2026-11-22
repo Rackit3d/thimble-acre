@@ -16,3 +16,5 @@ a { color: var(--green); }
 nav { text-align: center; margin-top: 40px; font-size: 15px; }
 nav a { margin: 0 10px; }
 small { color: var(--soft); }
+footer.studio { text-align: center; margin-top: 40px; }
+footer.studio img { width: min(240px, 60%); height: auto; display: block; margin: 0 auto 8px; border-radius: 8px; }
