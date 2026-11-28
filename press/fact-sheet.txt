@@ -1,12 +1,12 @@
 THIMBLE ACRE - FACT SHEET
 
-A cosy pixel farm for iPhone where every baby animal is a surprise.
+A cozy pixel farm for iPhone where every baby animal is a surprise.
 
 Developer:     Rackit (Kenny Allison)
-Release date:  16 November 2026
+Release date:  November 16, 2026
 Platform:      iPhone (iOS)
 Price:         Free to start. One optional purchase, the Full farm. No ads, no coins for sale, no paid luck.
-Genre:         Cosy farming, collecting, animal breeding
+Genre:         Cozy farming, collecting, animal breeding
 Age rating:    4+
 App Store:     https://apps.apple.com/app/id6832746787
 Press kit:     https://rackit3d.github.io/thimble-acre/press/
@@ -17,12 +17,15 @@ Thimble Acre is a small farm that keeps growing while you're away. Plant turnips
 
 Pair two animals and see what hatches. Coats pass down from both parents, and some are rare. Two rare parents might give you an epic, and two epics a legendary. The Coat Book keeps every coat you've found: 189 of them, across eight kinds of animal.
 
+Every week brings a festival. Play ring toss, the duck pond, fishing for prizes and guess the pumpkin; a perfect game wins that festival's prize to keep on your Prize shelf, sixteen in all. Enter the show and watch your best animal, crop and crafted good judged in the ring.
+
 FEATURES
 - 189 coats across hens, ducks, rabbits, cows, sheep, pigs, goats and donkeys
 - 32 crops, with mutations to find in the Seed Almanac
-- Village orders, seasons and summer fetes with prizes
+- A festival every week: four game booths, sixteen prizes to collect, a show judged in the ring
+- Village orders, the seasons, and a valley to mend
 - Answer your animals' wants, pull weeds, shoo the crow, chase off the fox
 - Send a postcard of a new hatch, or let a friend's animal stay a day on your farm
 
 VIDEOS AND STREAMING
-You're welcome to stream and monetise videos of Thimble Acre anywhere. The trailer, screenshots and logo are free to use in your coverage.
+You're welcome to stream and monetize videos of Thimble Acre anywhere. The trailer, screenshots and logo are free to use in your coverage.
